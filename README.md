@@ -5,6 +5,13 @@ Write text on the GitHub Universe 2026 badge with a real Morse key.
 The key plugs into the badge's I2C connector. The badge shows your dots and
 dashes as you send them and turns them into text.
 
+![The app writing HOLLY JOLLY, letter by letter](docs/demo.gif)
+
+*Captured from the badge's own screen, with simulated key presses. The green bar
+runs out when a letter is added, and the grey bar when a space is added.*
+
+![The app showing the message HOLLY JOLLY CHRISTMAS](docs/screenshot.png)
+
 ## You need
 
 - A GitHub Universe 2026 badge
